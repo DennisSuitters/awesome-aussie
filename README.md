@@ -16,7 +16,6 @@
   - [PHP](#appsphp)
   - [SaaS](#appssaas)
 - [Design Resources](#design)
-
 <hr>
 
 <a name="biz"></a>
@@ -44,7 +43,7 @@
 - **[Cradle Mountain Fishery and Camping](https://cradlemountainfisheryandcamping.com.au/)**
 <a name="bizweb"></a>
 #### Web Development
-- **[Diemen Design](https://diemen.design/)**
+- **[Diemen Design](https://diemendesign.com.au/)**
 - **[Raycraft Computer Consultants](https://raycraft.com.au/)**
 <a name="apps"></a>
 ### Apps, Softwares & Tools
@@ -78,6 +77,7 @@
   Campground and caravan park management software with online booking, interactive site maps, guest management and Stripe payments. Flat monthly fee, no booking commissions; Australia and New Zealand.
 <a name="design"></a>
 ### Design Resources
+- **[MakersReference](https://makersreference.info)**
 - **[Feathers](https://github.com/shandiya/feathers)** by [shandiya](https://github.com/shandiya)  
   Colour palettes for data visualisation, inspired by the plumage of Australian birds.  
   ![Stars](https://img.shields.io/github/stars/shandiya/feathers?style=flat-square)
