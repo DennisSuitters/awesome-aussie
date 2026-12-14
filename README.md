@@ -44,6 +44,8 @@
 - **[EntertainMe - PatchworK](https://entertainme.net.au/)**
 <a name="bizfinance"></a>
 #### Finance/Tax Tools
+- **[Australian AI Invoice & GST Validator](https://theaiconsultancy.com.au/xero-myob-cin7-ai-invoice-gst-benchmark-australia/)**
+  Free browser validator and MIT CLI for Australian ATO Modulus-89 ABN checksums, GST Act s 29-70 tax-invoice checks, and Xero, MYOB, and Cin7 workflows.
 - **[ReceiptClaimer](https://receiptclaimer.com.au/)**
   AI-powered receipt and tax deduction tracker for Australian landlords, contractors, and small businesses.
 <a name="bizhosting"></a>
