@@ -5,14 +5,10 @@
 - [Businesses](#biz)
   - [Collectibles - Figurines - Anime](#bizcollectibles)
   - [Computer Sales/Repairs](#bizsales)
-  - [Craft - Knitting - Toys - Clothing](#craft)
-  - [Earthmoving Services](#earthmoving)
-  - [Entertainment](#entertainment)
   - [Finance/Tax Tools](#bizfinance)
   - [Hosting and Domain Registration](#bizhosting) (100% Australian with Australian only Services)
   - [Massage Therapy](#therapy)
   - [Tourism - Camping - Fishing](#tourism)
-  - [Waste Management](#bizwaste)
   - [Web Development](#bizweb) (Non-WordPress)
 - [Apps, Softwares & Tools](#apps)
   - [Data and API](#appdata)
@@ -27,21 +23,10 @@
 ### Businesses
 <a name="bizcollectibles)"></a>
 #### Collectibles - Figurines - Anime
-- **[Anime Excess](https://animeexcess.com.au/)**
 - **[Lone Wolf Anime](https://lonewolfanime.com.au/)**
 <a name="bizsale"></a>
 #### Computer Sales/Repairs
-- **[Hays Technologies](https://haystechnologies.com.au/)**
 - **[Raycraft Computer Consultants](https://raycraft.com.au/)**
-<a name="craft"></a>
-#### Craft - Knitting - Toys - Clothing
-- **[Bizzyknits](https://bizzyknits.biz/)**
-<a name="earthmoving"></a>
-#### Earthmoving Services
-- **[AAAEarthworx](https://aaaearthworx.com.au/)**
-<a name="entertainment"></a>
-#### Entertainment
-- **[EntertainMe - PatchworK](https://entertainme.net.au/)**
 <a name="bizfinance"></a>
 #### Finance/Tax Tools
 - **[Australian AI Invoice & GST Validator](https://theaiconsultancy.com.au/xero-myob-cin7-ai-invoice-gst-benchmark-australia/)**
@@ -57,9 +42,6 @@
 <a name="tourism"></a>
 #### Tourism - Camping - Fishing
 - **[Cradle Mountain Fishery and Camping](https://cradlemountainfisheryandcamping.com.au/)**
-<a name="bizwaste"></a>
-#### Waste Management
-- **[Budget Skips Express](https://budgetskipsexpress.com.au/)**
 <a name="bizweb"></a>
 #### Web Development
 - **[Diemen Design](https://diemen.design/)**
