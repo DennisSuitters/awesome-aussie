@@ -75,6 +75,8 @@
   ![Stars](https://img.shields.io/github/stars/diemendesign/AuroraCMS?style=flat-square)
 <a name="appssaas"></a>
 #### SaaS
+- **[Logsage](https://www.logsage.com.au/)**  
+  Online logbook for Australian psychologists to record client work, supervision and professional development. Supervisors sign online for free. Hosted in Australia.
 - **[Spacecamps](https://spacecamps.com.au/)**  
   Campground and caravan park management software with online booking, interactive site maps, guest management and Stripe payments. Flat monthly fee, no booking commissions; Australia and New Zealand.
 <a name="design"></a>
