@@ -13,6 +13,7 @@
 - [Apps, Softwares & Tools](#apps)
   - [Data and API](#appdata)
   - [Games](#games)
+  - [Privacy](#appsprivacy)
   - [SaaS](#appssaas)
 - [Design Resources](#design)
 <hr>
@@ -72,6 +73,10 @@
   Tasmanian based Games Developer
 - **[Witch Beam Games](https://witchbeam.com.au/)** by [Witch Beam Games](https://twitter.com/witchbeamgames) on Twitter  
   Queensland based Games Developer
+<a name="appsprivacy"></a>
+#### Privacy
+- **[HadesHelm](https://github.com/yungSNAT/HadesHelm)**
+  Offline Rust CLI preparing Australian Privacy Act 1988 access, correction and deletion requests for data brokers, recruiters and businesses (AGPL-3.0-or-later).
 <a name="appssaas"></a>
 #### SaaS
 - **[AgronomyTas](https://github.com/DennisSuitters/AgronomyTas)** by [DiemenDesign](https://github.com/DennisSuitters)
