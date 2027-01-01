@@ -35,6 +35,8 @@
 - **[duguid.com.au](https://duguid.com.au/)**
   Free suite of 137 Australian tax and business calculators (WebMCP), 12 ATO rate tables, 7,430 depreciation effective lives and open-source accounting tools built in Australia.
 - **[Elegant Life Calculators](https://elegantlifeguides.com/calculators/)** - Free calculators for home, money and everyday sums (rug, curtain and paint sizing, discounts, percentages and dates), each with a short method and example. Runs in your browser, no sign-up. Made in Sydney by Muhammad Aamir Rao.
+- **[HealthCoverCompare Australia](https://healthcovercompare.com.au/)**
+  Free Australian Medicare rebate (2027 MBS), Medicare Levy Surcharge (MLS), Lifetime Health Cover (LHC) and OSHC calculators comparing all 47 APRA-registered health funds and 272 Commonwealth-declared private hospitals. Zero login, phone or email gates.
  - **[Well Suite](https://getwellsuite.com/)**
   Private browser-based finance tools for Australian sole traders: bank statements, reconciliation, receipts, invoices, BAS/GST and PDF redaction. Files stay on the user's device. Free to use, with optional one-time Pro upgrades and no subscription.
 - **[ReceiptClaimer](https://receiptclaimer.com.au/)**
@@ -56,6 +58,9 @@
 ### Apps, Softwares & Tools
 <a name="appdata"></a>
 #### Data and API
+- **[Australian Health Insurance & Medicare Open Data](https://github.com/healthcovercompare/australian-health-insurance-open-data)** by [HealthCoverCompare Australia](https://healthcovercompare.com.au/open-data/)  
+  CC BY 3.0 AU machine-readable CSV/JSON datasets, R package (`aushealthdata`), Python and npm SDKs covering all 47 APRA health funds, 272 declared private hospitals and 2027 MBS rebates.  
+  ![Stars](https://img.shields.io/github/stars/healthcovercompare/australian-health-insurance-open-data?style=flat-square)
 - **[Australian Post Codes](https://github.com/matthewproctor/australianpostcodes)** by [Matthew Proctor](https://github.com/matthewproctor)  
   Australian Post Codes.  
   ![Stars](https://img.shields.io/github/stars/matthewproctor/australianpostcodes?style=flat-square)
