@@ -13,7 +13,6 @@
 - [Apps, Softwares & Tools](#apps)
   - [Data and API](#appdata)
   - [Games](#games)
-  - [PHP](#appsphp)
   - [SaaS](#appssaas)
 - [Design Resources](#design)
 <hr>
