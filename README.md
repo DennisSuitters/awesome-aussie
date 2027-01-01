@@ -14,6 +14,7 @@
   - [Data and API](#appdata)
   - [Games](#games)
   - [PHP](#appsphp)
+  - [Privacy](#appsprivacy)
   - [SaaS](#appssaas)
 - [Design Resources](#design)
 <hr>
@@ -74,6 +75,10 @@
 - **[AuroraCMS](https://github.com/diemendesign/AuroraCMS)** by [DiemenDesign](https://github.com/diemendesign)  
   MIT Licensed Content Management System, geared for Australian Businesses.  
   ![Stars](https://img.shields.io/github/stars/diemendesign/AuroraCMS?style=flat-square)
+<a name="appsprivacy"></a>
+#### Privacy
+- **[HadesHelm](https://github.com/yungSNAT/HadesHelm)**
+  Offline Rust CLI preparing Australian Privacy Act 1988 access, correction and deletion requests for data brokers, recruiters and businesses (AGPL-3.0-or-later).
 <a name="appssaas"></a>
 #### SaaS
 - **[Logsage](https://www.logsage.com.au/)**  
