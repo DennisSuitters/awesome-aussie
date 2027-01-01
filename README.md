@@ -28,8 +28,12 @@
 - **[Raycraft Computer Consultants](https://raycraft.com.au/)**
 <a name="bizfinance"></a>
 #### Finance/Tax Tools
+- **[Australian Accounting](https://github.com/ryanduguid/australian-accounting)**
+  Open-source Australian tax, BAS, Division 7A and Payday Super calculation engines with 181 worksheets, 83 reviewed rate records and a native Rust MCP server (AGPL-3.0-or-later). Synthetic data only.
 - **[Australian AI Invoice & GST Validator](https://theaiconsultancy.com.au/xero-myob-cin7-ai-invoice-gst-benchmark-australia/)**
   Free browser validator and MIT CLI for Australian ATO Modulus-89 ABN checksums, GST Act s 29-70 tax-invoice checks, and Xero, MYOB, and Cin7 workflows.
+- **[duguid.com.au](https://duguid.com.au/)**
+  Free suite of 137 Australian tax and business calculators (WebMCP), 12 ATO rate tables, 7,430 depreciation effective lives and open-source accounting tools built in Australia.
 - **[Elegant Life Calculators](https://elegantlifeguides.com/calculators/)** - Free calculators for home, money and everyday sums (rug, curtain and paint sizing, discounts, percentages and dates), each with a short method and example. Runs in your browser, no sign-up. Made in Sydney by Muhammad Aamir Rao.
  - **[Well Suite](https://getwellsuite.com/)**
   Private browser-based finance tools for Australian sole traders: bank statements, reconciliation, receipts, invoices, BAS/GST and PDF redaction. Files stay on the user's device. Free to use, with optional one-time Pro upgrades and no subscription.
