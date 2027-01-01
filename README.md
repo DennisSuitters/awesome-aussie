@@ -13,7 +13,6 @@
 - [Apps, Softwares & Tools](#apps)
   - [Data and API](#appdata)
   - [Games](#games)
-  - [PHP](#appsphp)
   - [Privacy](#appsprivacy)
   - [SaaS](#appssaas)
 - [Design Resources](#design)
@@ -29,8 +28,12 @@
 - **[Raycraft Computer Consultants](https://raycraft.com.au/)**
 <a name="bizfinance"></a>
 #### Finance/Tax Tools
+- **[Australian Accounting](https://github.com/ryanduguid/australian-accounting)**
+  Open-source Australian tax, BAS, Division 7A and Payday Super calculation engines with 181 worksheets, 83 reviewed rate records and a native Rust MCP server (AGPL-3.0-or-later). Synthetic data only.
 - **[Australian AI Invoice & GST Validator](https://theaiconsultancy.com.au/xero-myob-cin7-ai-invoice-gst-benchmark-australia/)**
   Free browser validator and MIT CLI for Australian ATO Modulus-89 ABN checksums, GST Act s 29-70 tax-invoice checks, and Xero, MYOB, and Cin7 workflows.
+- **[duguid.com.au](https://duguid.com.au/)**
+  Free suite of 137 Australian tax and business calculators (WebMCP), 12 ATO rate tables, 7,430 depreciation effective lives and open-source accounting tools built in Australia.
 - **[Elegant Life Calculators](https://elegantlifeguides.com/calculators/)** - Free calculators for home, money and everyday sums (rug, curtain and paint sizing, discounts, percentages and dates), each with a short method and example. Runs in your browser, no sign-up. Made in Sydney by Muhammad Aamir Rao.
  - **[Well Suite](https://getwellsuite.com/)**
   Private browser-based finance tools for Australian sole traders: bank statements, reconciliation, receipts, invoices, BAS/GST and PDF redaction. Files stay on the user's device. Free to use, with optional one-time Pro upgrades and no subscription.
@@ -70,17 +73,17 @@
   Tasmanian based Games Developer
 - **[Witch Beam Games](https://witchbeam.com.au/)** by [Witch Beam Games](https://twitter.com/witchbeamgames) on Twitter  
   Queensland based Games Developer
-<a name="appsphp"></a>
-#### PHP
-- **[AuroraCMS](https://github.com/diemendesign/AuroraCMS)** by [DiemenDesign](https://github.com/diemendesign)  
-  MIT Licensed Content Management System, geared for Australian Businesses.  
-  ![Stars](https://img.shields.io/github/stars/diemendesign/AuroraCMS?style=flat-square)
 <a name="appsprivacy"></a>
 #### Privacy
 - **[HadesHelm](https://github.com/yungSNAT/HadesHelm)**
   Offline Rust CLI preparing Australian Privacy Act 1988 access, correction and deletion requests for data brokers, recruiters and businesses (AGPL-3.0-or-later).
 <a name="appssaas"></a>
 #### SaaS
+- **[AgronomyTas](https://github.com/DennisSuitters/AgronomyTas)** by [DiemenDesign](https://github.com/DennisSuitters)
+  Large and Small Farm Management.
+- **[AuroraCMS](https://github.com/diemendesign/AuroraCMS)** by [DiemenDesign](https://github.com/DennisSuitters)  
+  MIT Licensed Content Management System, geared for Australian Businesses.  
+  ![Stars](https://img.shields.io/github/stars/diemendesign/AuroraCMS?style=flat-square)
 - **[Logsage](https://www.logsage.com.au/)**  
   Online logbook for Australian psychologists to record client work, supervision and professional development. Supervisors sign online for free. Hosted in Australia.
 - **[Spacecamps](https://spacecamps.com.au/)**  
