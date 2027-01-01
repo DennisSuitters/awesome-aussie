@@ -74,9 +74,9 @@
   Queensland based Games Developer
 <a name="appssaas"></a>
 #### SaaS
-- **[AgronomyTas](https://github.com/DennisSuitters/AgronomyTas) by [DiemenDesign](https://github.com/DennisSuitters)
+- **[AgronomyTas](https://github.com/DennisSuitters/AgronomyTas)** by [DiemenDesign](https://github.com/DennisSuitters)
   Large and Small Farm Management.
-- **[AuroraCMS](https://github.com/diemendesign/AuroraCMS)** by [DiemenDesign](https://github.com/diemendesign)  
+- **[AuroraCMS](https://github.com/diemendesign/AuroraCMS)** by [DiemenDesign](https://github.com/DennisSuitters)  
   MIT Licensed Content Management System, geared for Australian Businesses.  
   ![Stars](https://img.shields.io/github/stars/diemendesign/AuroraCMS?style=flat-square)
 - **[Logsage](https://www.logsage.com.au/)**  
